@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "fx_block_esp",
+	"version": "${version}",
+	"name": "FX Block ESP",
+	"description": "Customizable block ESP with a GUI: pick blocks, colors, outline/fill, distance and thickness. Client-side only.",
+	"authors": [
+		"FX"
+	],
+	"license": "MIT",
+	"icon": "assets/fx_block_esp/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.fx.blockesp.FxBlockEspClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
